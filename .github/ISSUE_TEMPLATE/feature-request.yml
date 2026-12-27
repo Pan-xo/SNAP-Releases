@@ -1,0 +1,20 @@
+name: Feature request
+description: Suggest a change to the experience.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report will be public. Omit account details, screenshots with personal data, raw logs, torrent identifiers, private URLs and backups.
+        [Report security concerns privately](https://github.com/Pan-xo/SNAP-Releases/security/advisories/new).
+  - type: textarea
+    id: summary
+    attributes:
+      label: What are you trying to do?
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: How should SNAP handle it?
+    validations:
+      required: true

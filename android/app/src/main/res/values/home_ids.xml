@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="snap_home_page" type="id" />
+    <item name="snap_home_header" type="id" />
+    <item name="snap_home_shelves" type="id" />
+    <item name="snap_featured_banner" type="id" />
+    <item name="snap_featured_pages" type="id" />
+</resources>

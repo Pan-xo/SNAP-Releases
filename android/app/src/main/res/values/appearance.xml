@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="snapBackground" format="color" />
+    <attr name="snapSurface" format="color" />
+    <attr name="snapControl" format="color" />
+    <attr name="snapAccent" format="color" />
+    <attr name="snapText" format="color" />
+    <attr name="snapMuted" format="color" />
+    <attr name="snapTint" format="color" />
+
+    <!-- Forest, Violet and the OLED supporting colors are Material tonal palettes.
+         They were generated offline with Material Color Utilities 0.3.0.
+         OLED uses true black for the page background. -->
+    <style name="Theme.Snap.Dark" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">?attr/snapBackground</item>
+        <item name="android:colorBackground">?attr/snapSurface</item>
+        <item name="android:colorAccent">?attr/snapAccent</item>
+        <item name="android:colorButtonNormal">?attr/snapControl</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+    <style name="Theme.Snap.Oled" parent="Theme.Snap.Dark">
+        <item name="snapBackground">#000000</item>
+        <item name="snapSurface">#212428</item>
+        <item name="snapControl">#2B2E33</item>
+        <item name="snapAccent">#A0CAFD</item>
+        <item name="snapText">#ECEDF4</item>
+        <item name="snapMuted">#C3C7CF</item>
+        <item name="snapTint">#456F9D</item>
+    </style>
+    <style name="Theme.Snap.Forest" parent="Theme.Snap.Dark">
+        <item name="snapBackground">#0F1511</item>
+        <item name="snapSurface">#1F2521</item>
+        <item name="snapControl">#2A302C</item>
+        <item name="snapAccent">#8FD5AF</item>
+        <item name="snapText">#EAEFE9</item>
+        <item name="snapMuted">#C0C9C1</item>
+        <item name="snapTint">#347959</item>
+    </style>
+    <style name="Theme.Snap.Violet" parent="Theme.Snap.Dark">
+        <item name="snapBackground">#151218</item>
+        <item name="snapSurface">#252328</item>
+        <item name="snapControl">#302D33</item>
+        <item name="snapAccent">#D5BBFC</item>
+        <item name="snapText">#F3ECF4</item>
+        <item name="snapMuted">#CBC4CF</item>
+        <item name="snapTint">#78629C</item>
+    </style>
+</resources>

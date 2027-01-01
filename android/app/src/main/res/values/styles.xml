@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Snap" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="snapBackground">#0B1019</item>
+        <item name="snapSurface">#17212F</item>
+        <item name="snapControl">#212A37</item>
+        <item name="snapAccent">#9DE6E7</item>
+        <item name="snapText">#EFF5FA</item>
+        <item name="snapMuted">#B9C6D6</item>
+        <item name="snapTint">#285A6A</item>
+        <item name="android:windowBackground">?attr/snapBackground</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>

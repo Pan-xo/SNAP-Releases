@@ -1,47 +1,23 @@
-<p align="center">
-  <img src="assets/branding/snap.svg" alt="SNAP" width="92">
-</p>
+# SNAP for Android
 
-<h1 align="center">SNAP for Android</h1>
+SNAP is a free anime catalog, tracker and player for Android 9 or later on ARM64 and x86-64. The first public APK is in preparation.
 
-<p align="center">Discover anime, keep track of your series and pick up the exact episode where you left off.</p>
+## Build
 
-<p align="center"><strong>Coming soon — SNAP 1.0</strong></p>
-<p align="center"><img src="assets/branding/status.svg" alt="Android 9 and newer · ARM64 and x86-64 · Free · Pre-release" width="390"></p>
+Use JDK 17, Gradle 8.11.1 and Android SDK 36. Set `ANDROID_HOME` to your SDK. For a local build without MyAnimeList, run the following from this directory.
 
-<p align="center"><a href="docs/getting-started.md">Getting started</a> · <a href="docs/installation.md">Installation</a> · <a href="docs/faq.md">FAQ</a> · <a href="https://github.com/Pan-xo/SNAP-Releases/discussions">Discussions</a></p>
+```sh
+gradle :android:app:assembleDebug -PSNAP_ALLOW_UNCONFIGURED_MAL=true -PSNAP_SOURCE_SHA="$(cat SOURCE-REVISION)"
+```
 
-## What you can do in SNAP
+To use the catalog, set `ORG_GRADLE_PROJECT_MAL_CLIENT_ID` to your registered application ID and omit `-PSNAP_ALLOW_UNCONFIGURED_MAL=true`. Use `-PSNAP_LIBVLC_AAR=/path/to/libvlc-all.aar` to substitute a compatible local SDK. For a release build, set your own `SNAP_RELEASE_KEYSTORE`, `SNAP_RELEASE_STORE_PASSWORD`, `SNAP_RELEASE_KEY_ALIAS` and `SNAP_RELEASE_KEY_PASSWORD` and run `gradle :android:app:assembleRelease -PSNAP_PUBLIC_RELEASE=true` with the same source revision.
 
-| | |
-| --- | --- |
-| **Explore** | Browse seasonal picks, upcoming titles, characters and related series. Follow a franchise across sequels and alternate stories. |
-| **Track** | Keep a local list or connect MyAnimeList to sync watch status, ratings and episode progress. |
-| **Play** | Select an episode, change audio or subtitles and switch between fullscreen, compact playback and picture-in-picture. |
-| **Keep watching** | Resume a selected file, move between episodes in a collection or save an episode for offline viewing. |
-| **Personalize** | Choose Midnight, OLED Black, Forest or Violet and set preferred audio and subtitle languages. |
+## Source and licenses
 
-SNAP is an independent Android app. Bring media you have permission to use and share. BitTorrent transfers can upload pieces to other peers and reveal your IP address. [How source discovery and privacy work](PRIVACY.md)
+Copyright © SNAP contributors. The Android client and build scripts use [GPL-3.0-or-later](LICENSE). The [deployed service source](server/) uses [AGPL-3.0-or-later](server/LICENSE).
 
-## Inside SNAP
+For local use, run PocketBase 0.39.9 from `server/` with `pocketbase migrate up` and `pocketbase serve --http=127.0.0.1:8090`. The optional catalog needs Python 3.10+ with SQLite FTS5. Run `python3 nyaa_snapshot.py --db releases.sqlite refresh` every five minutes and `python3 nyaa_snapshot.py --db releases.sqlite serve` for local searches.
 
-<p align="center">
-  <img src="assets/screenshots/settings.png" alt="SNAP Library settings" width="30%">
-  <img src="assets/screenshots/themes.png" alt="App theme selection" width="30%">
-  <img src="assets/screenshots/languages.png" alt="Preferred audio and subtitle languages" width="30%">
-</p>
+Third-party components retain their [own licenses](android/app/src/main/assets/licenses/). Native build references include [LibVLC 3.7.7](https://code.videolan.org/videolan/libvlcjni/-/tree/0b8dc65efb203c86a0476bc337ddd99ecf1c0ef6) and [libtorrent4j 2.1.0-39](https://github.com/aldenml/libtorrent4j/tree/v2.1.0-39).
 
-## Get the first release
-
-The first public build is in preparation. Choose **Watch → Custom → Releases** on GitHub for a notification when it ships. Signed APKs, checksums, release notes and corresponding source archives will be available under [Releases](https://github.com/Pan-xo/SNAP-Releases/releases).
-
-## Help and feedback
-
-- [Troubleshoot playback or installation](docs/troubleshooting.md)
-- [Report an issue or suggest a feature](https://github.com/Pan-xo/SNAP-Releases/issues/new/choose)
-- [Report a security concern privately](SECURITY.md)
-- [Community recommendations](docs/community.md) · [Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md)
-
-## Licenses
-
-SNAP's Android app and original documentation use [GPL-3.0-or-later](LICENSE). SNAP's community server code uses [AGPL-3.0-or-later](LICENSES/AGPL-3.0-or-later.txt). Third-party materials retain their own terms. [Licensing and notices](THIRD_PARTY_NOTICES.md)
+[Privacy and support](PRIVACY.md)

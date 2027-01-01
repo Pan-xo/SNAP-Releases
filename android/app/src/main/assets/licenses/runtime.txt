@@ -1,0 +1,279 @@
+SNAP for Android
+Copyright © SNAP contributors. GPL-3.0-or-later.
+Source and notices are distributed with SNAP releases.
+https://github.com/Pan-xo/SNAP-Releases/releases
+
+Runtime libraries
+
+Each entry lists the version, the license declared by the publisher and the SHA-256 of the resolved artifact.
+Native libraries can include additional components with their own terms.
+
+androidx.annotation:annotation-experimental:1.3.1
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+e4d49dc3880b7b7437ea54ce71461e02897faa4e1ecc53e63ecadb1a14c20c9c
+
+androidx.annotation:annotation-jvm:1.7.1
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+e36b8e4b8393a4adc74e3d4ab22ad5a36396f0cea2e40b5734eae14937dfd224
+
+androidx.arch.core:core-common:2.1.0
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+fe1237bf029d063e7f29fe39aeaf73ef74c8b0a3658486fc29d3c54326653889
+
+androidx.arch.core:core-runtime:2.1.0
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+dd77615bd3dd275afb11b62df25bae46b10b4a117cd37943af45bdcbf8755852
+
+androidx.asynclayoutinflater:asynclayoutinflater:1.0.0
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+f7eab60c57addd94bb06275832fe7600611beaaae1a1ec597c231956faf96c8b
+
+androidx.collection:collection:1.0.0
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+9c8d117b5c2bc120a1cdfeb857e05b495b16c36013570372a708f7827e3ac9f9
+
+androidx.concurrent:concurrent-futures:1.0.0
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+5595a40e278a7b39fa78a09490e3d7f3faa95c7b01447148bd38b5ade0605c35
+
+androidx.coordinatorlayout:coordinatorlayout:1.0.0
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+e508c695489493374d942bf7b4ee02abf7571d25aac4c622e57d6cd5cd29eb73
+
+androidx.core:core-ktx:1.5.0
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+5964cfe7a4882da2a00fb6ca3d3a072d04139208186f7bc4b3cb66022764fc42
+
+androidx.core:core:1.7.0
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+aaf6734226fff923784f92f65d78a2984dbf17534138855c5ce2038f18656e0b
+
+androidx.core:core:1.7.0
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+aaf6734226fff923784f92f65d78a2984dbf17534138855c5ce2038f18656e0b
+
+androidx.cursoradapter:cursoradapter:1.0.0
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+a81c8fe78815fa47df5b749deb52727ad11f9397da58b16017f4eb2c11e28564
+
+androidx.customview:customview-poolingcontainer:1.0.0
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+3584102fc49bf399c56e3b7be4bfe12000c46112320cd8cf85cc0a8f93f3e752
+
+androidx.customview:customview:1.0.0
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+20e5b8f6526a34595a604f56718da81167c0b40a7a94a57daa355663f2594df2
+
+androidx.documentfile:documentfile:1.0.0
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+865a061ef2fad16522f8433536b8d47208c46ff7c7745197dfa1eeb481869487
+
+androidx.drawerlayout:drawerlayout:1.0.0
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+9402442cdc5a43cf62fb14f8cf98c63342d4d9d9b805c8033c6cf7e802749ac1
+
+androidx.exifinterface:exifinterface:1.3.6
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+1804105e9e05fdd8f760413bad5de498c381aa329f4f9d94c851bc891ac654c6
+
+androidx.fragment:fragment:1.0.0
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+65dd32d71fe65a32e77989a6cfb1ad09307038927f82a740c7611162d0b518f8
+
+androidx.interpolator:interpolator:1.0.0
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+33193135a64fe21fa2c35eec6688f1a76e512606c0fc83dc1b689e37add7732a
+
+androidx.legacy:legacy-support-core-ui:1.0.0
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+0d1260c6e7e6a337f875df71b516931e703f716e90889817cd3a20fa5ac3d947
+
+androidx.legacy:legacy-support-core-utils:1.0.0
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+a7edcf01d5b52b3034073027bc4775b78a4764bb6202bb91d61c829add8dd1c7
+
+androidx.legacy:legacy-support-v4:1.0.0
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+78fec1485f0f388a4749022dd51416857127cd2544ae1c3fd0b16589055480b0
+
+androidx.lifecycle:lifecycle-common:2.3.1
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+15848fb56db32f4c7cdc72b324003183d52a4884d6bf09be708ac7f587d139b5
+
+androidx.lifecycle:lifecycle-livedata-core:2.0.0
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+fde334ec7e22744c0f5bfe7caf1a84c9d717327044400577bdf9bd921ec4f7bc
+
+androidx.lifecycle:lifecycle-livedata:2.0.0
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+c82609ced8c498f0a701a30fb6771bb7480860daee84d82e0a81ee86edf7ba39
+
+androidx.lifecycle:lifecycle-runtime:2.3.1
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+dd294f4a689c71ff877fd41f3b67a3a62f7760d44ce420e6130f1fc3569d8f00
+
+androidx.lifecycle:lifecycle-viewmodel:2.0.0
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+d6460aea1b6bad80ab14cf88297e9e43bfde8d87c3e5c28f2c508233ffbcc062
+
+androidx.loader:loader:1.0.0
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+11f735cb3b55c458d470bed9e25254375b518b4b1bad6926783a7026db0f5025
+
+androidx.localbroadcastmanager:localbroadcastmanager:1.0.0
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+e71c328ceef5c4a7d76f2d86df1b65d65fe2acf868b1a4efd84a3f34336186d8
+
+androidx.media3:media3-common:1.10.1
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+39686f54ff6baf8cbc841199afd55619533eaef2ab6cd0efc32b8a3c55dd88c3
+
+androidx.media3:media3-container:1.10.1
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+a198b62c577fa434941282fbfa31eb66ff0ff308a6573edf0b5dd01f4e38445d
+
+androidx.media3:media3-database:1.10.1
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+520e6f814e42a7d428db187ac073b453c0fcba0f4f5f4edd1cf33fafd2cfb740
+
+androidx.media3:media3-datasource:1.10.1
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+e22f9f779047ce951152c793af094593e7cbb52475a82d56fa4f869fd319e700
+
+androidx.media3:media3-decoder:1.10.1
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+a9fb2b8fa1d54b4a8d6bda98a1c655b04d59c74b3ace7e2503e9e39830f13aee
+
+androidx.media3:media3-exoplayer:1.10.1
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+19090f829afbbb595d67618f59c212f72b433ac01dc72b47594cf42552c8ed61
+
+androidx.media3:media3-extractor:1.10.1
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+3c823279356b64f4215a8c6cb1e6bfa60c533351a651786ad6fa69ad001ef1b1
+
+androidx.media3:media3-ui:1.10.1
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+ceb6df6e096df142865760d06439baa878aa0dead4eaa7b5fb5e4c30d1589392
+
+androidx.media:media:1.0.0
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+b23b527b2bac870c4a7451e6982d7132e413e88d7f27dbeb1fc7640a720cd9ee
+
+androidx.print:print:1.0.0
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+1d5c7f3135a1bba661fc373fd72e11eb0a4adbb3396787826dd8e4190d5d9edd
+
+androidx.recyclerview:recyclerview:1.3.0
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+d65928a00f63589a49e21925412e0f48852f89254b07b03c030d560f91effc88
+
+androidx.slidingpanelayout:slidingpanelayout:1.0.0
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+76bffb7cefbf780794d8817002dad1562f3e27c0a9f746d62401c8edb30aeede
+
+androidx.swiperefreshlayout:swiperefreshlayout:1.0.0
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+9761b3a809c9b093fd06a3c4bbc645756dec0e95b5c9da419bc9f2a3f3026e8d
+
+androidx.versionedparcelable:versionedparcelable:1.1.1
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+57e8d93260d18d5b9007c9eed3c64ad159de90c8609ebfc74a347cbd514535a4
+
+androidx.viewpager:viewpager:1.0.0
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+147af4e14a1984010d8f155e5e19d781f03c1d70dfed02a8e0d18428b8fc8682
+
+com.google.guava:failureaccess:1.0.2
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+8a8f81cf9b359e3f6dfa691a1e776985c061ef2f223c9b2c80753e1b458e8064
+
+com.google.guava:guava:33.3.1-android
+Apache License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+2c3e41d1b380f2044d257947a3aa82dabf3ae4b978622745254aa18b6cf89ab0
+
+com.google.guava:listenablefuture:9999.0-empty-to-avoid-conflict-with-guava
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+b372a037d4230aa57fbeffdef30fd6123f9c0c2db85d0aced00c91b974f33f99
+
+org.jetbrains.kotlin:kotlin-stdlib:2.2.10
+The Apache License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+9c67cc79efd6b9215b49d2a4308f5f3433537376c7c88e89bdd6729bd096e61a
+
+org.jetbrains:annotations:13.0
+The Apache Software License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0.txt
+ace2a10dc8e2d5fd34925ecac03e4988b2c0f851650c94b8cef49ba1bd111478
+
+org.libtorrent4j:libtorrent4j-android-arm64:2.1.0-39
+The MIT License
+https://github.com/aldenml/libtorrent4j/blob/master/LICENSE.md
+59aa4c32c0dc62c95e24c2e3fdf805624625a1f8214e2442fae492e381ecbbdc
+
+org.libtorrent4j:libtorrent4j-android-x86_64:2.1.0-39
+The MIT License
+https://github.com/aldenml/libtorrent4j/blob/master/LICENSE.md
+07ed97a0cbffbd8573a838e42549aa139b04d00ae2769eeef1a6a5402aba0cf3
+
+org.libtorrent4j:libtorrent4j:2.1.0-39
+The MIT License
+https://github.com/aldenml/libtorrent4j/blob/master/LICENSE.md
+f3cc58c318c7bcb680c9e20fd69695dd149602f33ccd953f932790dc771a4e35
+
+org.nanohttpd:nanohttpd:2.3.1
+The BSD 3-Clause License
+http://opensource.org/licenses/BSD-3-Clause
+de864c47818157141a24c9acb36df0c47d7bf15b7ff48c90610f3eb4e5df0e58
+
+org.videolan.android:libvlc-all:3.7.7
+GNU Lesser General Public License, version 2.1
+https://www.gnu.org/licenses/old-licenses/lgpl-2.1.en.html
+b48dab96e0e90e34cce3861963500c144a5aadb1b249d501d6a4b104d849e61b
